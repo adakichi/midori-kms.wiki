@@ -69,12 +69,12 @@
     - [ ] 電話にでた→server 電話を切った→server で電話に出た件数カウント
     - [ ] 電話中のステータス表示3.の機能と連携  
 
-##### EndPoint
- * 検索　 [serverアドレス]/api/biztel/search/
- * 応答時 [serverアドレス]/api/biztel/pickup/
- * 切断時 [serverアドレス]/api/biztel/hangup/  
-BIZTEL CTIに[EndPoint]/?tel={TEL}&called={CALLED}
-と設定してください。
+    ##### EndPoint
+     * 検索　 [serverアドレス]/api/biztel/search/ 受任番号を返します。
+     * 応答時 [serverアドレス]/api/biztel/pickup/ SAIZOのURLを返します。
+     * 切断時 [serverアドレス]/api/biztel/hangup/ 特に何も返しません。（通話中かどうかの確認用）  
+    BIZTEL CTIに[EndPoint]/?tel={TEL}&called={CALLED}
+    と設定してください。
 14. ### 基幹システムSとの連携
     - [ ] ヘッドレスブラウザでクローリング
     - [ ] データの更新をする
