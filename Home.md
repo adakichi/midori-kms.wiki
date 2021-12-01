@@ -67,8 +67,9 @@
 13. ##### BIZTEL CTI連携
     - [ ] http通信で電話番号検索
     - [ ] 電話にでた→server 電話を切った→server で電話に出た件数カウント
-    - [ ] 電話中のステータス表示3.の機能と連携
-EndPoint
+    - [ ] 電話中のステータス表示3.の機能と連携  
+
+#####EndPoint
  * 検索　 [serverアドレス]/api/biztel/search/
  * 応答時 [serverアドレス]/api/biztel/pickup/
  * 切断時 [serverアドレス]/api/biztel/hangup/  
